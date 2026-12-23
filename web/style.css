@@ -1,0 +1,10 @@
+:root {
+  --text: #1c1c1f;
+  --muted: #6b6b76;
+  --line: #e4e4e9;
+  --accent: #3b5bdb;
+  font-family: system-ui, sans-serif;
+  color: var(--text);
+}
+body { margin: 0; }
+main { max-width: 32rem; margin: 3rem auto; padding: 0 1rem; }
