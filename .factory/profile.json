@@ -1,12 +1,9 @@
 {
   "version": 1,
   "stack": "react-node",
-  "install": "npm ci",
-  "commands": {
-    "typecheck": "npm run typecheck",
-    "lint": "npm run lint",
-    "test": "npm test",
-    "build": "npm run build"
-  },
+  "install": "pnpm install --frozen-lockfile",
+  "commands": { "typecheck": "pnpm typecheck", "test": "pnpm test", "build": "pnpm build" },
+  "serve": { "command": "pnpm start", "url": "http://127.0.0.1:3000" },
+  "ui": { "tokenFiles": ["src/tokens.css"], "sourceDirs": ["src"], "design": "DESIGN.md" },
   "ciChecks": ["ci"]
 }

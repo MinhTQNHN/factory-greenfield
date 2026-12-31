@@ -1,3 +1,10 @@
-# New project
+# App
 
-The smallest project the Space software factory can work on: an empty page, an API and CI.
+```bash
+pnpm install
+pnpm dev
+```
+
+Or in Docker: `docker build -t app . && docker run --rm -p 3000:3000 app`
+
+`AGENTS.md` describes the code, `DESIGN.md` the look. Third-party code: `NOTICE.md`.
