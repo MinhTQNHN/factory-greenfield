@@ -1,49 +1,45 @@
 /* Every colour, font and radius of the product. DESIGN.md says why; both must say the same. */
 :root {
-  --sans: system-ui, sans-serif;
-  --radius: 0.5rem;
+  --bg: #F6F3ED;
+  --surface: #FCFBF8;
+  --text: #1F241F;
+  --muted: #50594F;
+  --accent: #285943;
+  --line: #DBD4C7;
+  --radius: 10px;
+  --space: 16px;
+  --font-head: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --accent-ink: #FFFFFF;
+  --accent-soft: #E8F0EB;
+  --surface-warm: #EFEAE0;
+  --warn: #8C4216;
+  --warn-soft: #F7ECE2;
+  --full: #6E2E26;
+  --full-soft: #F5E6E4;
+  --max-w: 1120px;
 
-  --background: #ffffff;
-  --foreground: #171717;
-  --card: #ffffff;
-  --card-foreground: #171717;
-  --popover: #ffffff;
-  --popover-foreground: #171717;
-  --primary: #171717;
-  --primary-foreground: #fafafa;
-  --secondary: #f2f2f2;
-  --secondary-foreground: #171717;
-  --muted: #f2f2f2;
-  --muted-foreground: #595959;
-  --accent: #f2f2f2;
-  --accent-foreground: #171717;
-  --destructive: #b91c1c;
-  --destructive-foreground: #ffffff;
-  --border: #e0e0e0;
-  --input: #8a8a8a;
-  --ring: #525252;
+  --sans: var(--font-body); --background: var(--bg); --foreground: var(--text);
+  --card: var(--surface); --card-foreground: var(--text); --popover: var(--surface); --popover-foreground: var(--text);
+  --primary: var(--accent); --primary-foreground: var(--accent-ink); --secondary: var(--surface-warm); --secondary-foreground: var(--text);
+  --muted-foreground: var(--muted); --accent-foreground: var(--accent); --destructive: var(--full); --destructive-foreground: var(--accent-ink);
+  --border: var(--line); --input: var(--line); --ring: var(--accent);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #101010;
-    --foreground: #f2f2f2;
-    --card: #181818;
-    --card-foreground: #f2f2f2;
-    --popover: #1e1e1e;
-    --popover-foreground: #f2f2f2;
-    --primary: #f2f2f2;
-    --primary-foreground: #171717;
-    --secondary: #292929;
-    --secondary-foreground: #f2f2f2;
-    --muted: #292929;
-    --muted-foreground: #ababab;
-    --accent: #292929;
-    --accent-foreground: #f2f2f2;
-    --destructive: #f87171;
-    --destructive-foreground: #1c0a0a;
-    --border: #2e2e2e;
-    --input: #707070;
-    --ring: #a3a3a3;
+    --bg: #161815;
+    --surface: #1F231E;
+    --text: #F2EFE8;
+    --muted: #B6BCB1;
+    --accent: #7CC1A0;
+    --line: #343A32;
+    --accent-ink: #112018;
+    --accent-soft: #1E3228;
+    --surface-warm: #272B24;
+    --warn: #E9A773;
+    --warn-soft: #35251A;
+    --full: #ECA098;
+    --full-soft: #36201E;
   }
 }
